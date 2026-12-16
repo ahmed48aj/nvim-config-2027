@@ -1,0 +1,9 @@
+# Format-on-save (conform -> stylua) and manual runs read this file.
+# Without it stylua defaults to tabs, which would rewrite every file in the
+# repo; the house style here is two spaces and double quotes.
+column_width = 120
+line_endings = "Unix"
+indent_type = "Spaces"
+indent_width = 2
+quote_style = "AutoPreferDouble"
+call_parentheses = "Always"
